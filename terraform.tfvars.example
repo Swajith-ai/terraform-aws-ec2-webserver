@@ -1,0 +1,7 @@
+instance_type = "t2.micro"
+
+key_pair_name = "your-real-key-name"
+
+allowed_ssh_ip = "your-real-public-ip/32"
+
+instance_name = "Terraform-Web-Server"

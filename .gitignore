@@ -1,0 +1,26 @@
+# Terraform state files
+terraform.tfstate
+terraform.tfstate.*
+
+# Terraform variables containing secrets
+terraform.tfvars
+
+# Terraform crash logs
+crash.log
+crash.*.log
+
+# Terraform provider plugins
+.terraform/
+
+# Sensitive AWS files
+.aws/
+*.pem
+
+# Terraform override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# VS Code settings
+.vscode/
